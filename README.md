@@ -60,7 +60,7 @@ Neste perfil você encontrará exercícios, projetos da graduação, práticas d
 ## 📫 Contato
 
 - **LinkedIn:** [linkedin.com/in/pedro-davi](https://www.linkedin.com/in/pedro-davi/)
-- **Email:** [seu-email@exemplo.com](mailto:seu-email@exemplo.com)
+- **Email:** [seu-email@exemplo.com](pedrodavifaria02@gmail.com)
 
 ---
 
