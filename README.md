@@ -66,6 +66,7 @@ Busco oportunidades para aplicar esses conhecimentos, aprender com desafios reai
 | **Receitas da Vovó** | Site de receitas doces, salgadas e bebidas. Projeto final de um curso do SENAI | HTML, CSS, JavaScript | [Repositório](https://github.com/PedroDavi25/Receitas_da_Vovo) · [Site no ar](https://pedrodavi25.github.io/Receitas_da_Vovo/) |
 
 Estou direcionando meus estudos para dados e vou publicar aqui os próximos projetos com Python e SQL.
+
 ---
 
 ## 📫 Contato
