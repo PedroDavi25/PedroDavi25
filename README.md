@@ -20,22 +20,32 @@ Meu objetivo é iniciar e desenvolver minha carreira na área de Dados, evoluind
 - **SQL:** consultas, relacionamentos, agregações e bancos de dados relacionais
 - **Análise de Dados:** organização, exploração e interpretação de informações
 - **Visualização de Dados:** construção de relatórios e dashboards para apoiar decisões
-- **Cloud:** conhecimentos básicos sobre serviços e infraestrutura em nuvem
 
 Busco oportunidades para aplicar esses conhecimentos, aprender com desafios reais e contribuir com soluções orientadas por dados.
 
 ---
 
-## Tecnologias usadas nos meus projetos
+## Tecnologias
 
-<div>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+- Front-end
+<p align="center">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+</p>
+
+- Programação e dados
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+</p>
+
+- Ferramentas
+<p align="center">
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</div>
+</p>
 
-*Tecnologias em estudo e prática; meu nível de experiência varia entre elas.*
+<p><em>Em estudo: SQL e MySQL, análise e visualização de dados.</em></p>
 
 ---
 
@@ -50,8 +60,12 @@ Busco oportunidades para aplicar esses conhecimentos, aprender com desafios reai
 
 ## 📂 Projetos e estudos
 
-Neste perfil você encontrará exercícios, projetos da graduação, práticas de programação e experimentos pessoais. Estou organizando os repositórios para documentar meu aprendizado e tornar minha evolução visível.
+| Projeto | Descrição | Tecnologias | Links |
+|---|---|---|---|
+| **Exercícios de Software Básico** | Exercícios de Python da faculdade, de sintaxe básica a listas, dicionários e matrizes | Python | [Repositório](https://github.com/PedroDavi25/Exercicios_Software_Basico-Faculdade) |
+| **Receitas da Vovó** | Site de receitas doces, salgadas e bebidas. Projeto final de um curso do SENAI | HTML, CSS, JavaScript | [Repositório](https://github.com/PedroDavi25/Receitas_da_Vovo) · [Site no ar](https://pedrodavi25.github.io/Receitas_da_Vovo/) |
 
+Estou direcionando meus estudos para dados e vou publicar aqui os próximos projetos com Python e SQL.
 ---
 
 ## 📫 Contato
